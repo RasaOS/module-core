@@ -1,9 +1,10 @@
 {
   "$schema": "https://rasa-os.github.io/schema/rasa.schema.v1.json",
-  "contract_version": "1.3.0",
+  "contract_version": "1.4.0",
   "name": "rasa.module.core",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "kind": "module",
+  "nature": "brain",
   "aliases": [
     "module-core"
   ],
@@ -33,7 +34,8 @@
       "role": "module",
       "subject": "the module template",
       "goal": "bring the module template into a project as an installable RasaOS module"
-    }
+    },
+    "corpora": []
   },
   "element": {
     "description": "Files mirrored into the install target per canon ELEMENT_CONTRACT.md §7. The template ships a subject-agnostic starter set under content/ — all registered here as opt-in: covered by check-manifest, but NOT installed automatically. Forks change the policy to directory-mirror/file-replace as they adopt/extend content/.",
