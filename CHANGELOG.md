@@ -4,6 +4,13 @@ Reverse-chronological. Each entry is a version bump.
 
 ---
 
+## 0.2.0 — 2026-12-11
+
+### Corpus-ready + `nature` (canon SA-038)
+
+- `rasa.json`: `"nature": "brain"`, an empty `rasa.corpora` slot (every tenant, domain, role and module is designed to use a structured corpus, CO-001), contract `1.4.0`.
+- `content/SHAPE.md`: new "Corpora" section — inline vs corpus, declaring one, finding its data, citation. Forks inherit both.
+
 ## 0.1.1 — 2026-07-09
 
 ### Element identity layer (canon SA-025)
